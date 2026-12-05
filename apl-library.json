@@ -1,0 +1,20 @@
+{
+  "name": "kgcl_rdflib",
+  "package": "kgcl-rdflib",
+  "version": "1.0.0",
+  "title": "مكتبة kgcl_rdflib — مكتبة kgcl_rdflib للغة APL للغة APL",
+  "description": "مكتبة kgcl_rdflib للغة APL. كلمات عربية للغة APL تلف حزمة kgcl_rdflib.",
+  "entry": "kgcl_rdflib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kgcl-rdflib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kgcl_rdflib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kgcl_rdflib"
+}
